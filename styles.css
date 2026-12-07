@@ -1,0 +1,357 @@
+/*
+Name: Andrea Rosales
+Date: December 6 , 2026
+Description: Styles CSS..
+*/
+
+/* GENERAL STYLES */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #E9EEF0;
+    color: #252E35;
+}
+main {
+    padding: 3%;
+}
+main a {
+    color: #465d6c;
+}
+main h2 {
+    color: #464d6c;
+}
+h1, h2 {
+    font-family: Georgia, serif;
+}
+main p a {
+    margin-right: 15px;
+}
+
+/* HEADER AND NAVIGATION - ALL PAGES */
+header {
+    background-color: rgba(0, 0, 0, 0.70);
+    color: white;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    border-bottom: 3px solid #8299A8;
+}
+
+nav {
+    flex: 1;
+}
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: space-around;
+}
+nav li {
+    display: inline;
+    margin-right: 25px;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+/* HOME PAGE */
+.home-layout {
+    display: flex;
+    align-items: center;
+    gap: 4%;
+}
+.home-intro {
+    width: 45%;
+    position: relative;
+    overflow: hidden;
+    padding: 3%;
+    box-sizing: border-box;
+}
+.home-photo {
+    width: 55%;
+}
+.home-photo img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+}
+.home-page {
+    position: relative;
+    background: transparent;
+}
+.home-page ul {
+    color: white;
+}
+.home-page::before {
+    content: "";
+    position: fixed;
+    top: -10px;
+    left: -10px;
+    width: calc(100% + 20px);
+    height: calc(100% + 20px);
+    background-image: url("images/P2.JPG");
+    background-size: cover;
+    background-position: center;
+    filter: blur(8px);
+    z-index: -1;
+}
+.home-intro h2 {
+    font-size: 2em;
+    color: black;
+}
+.home-intro p {
+    color: white;
+}
+
+/* ABOUT ME PAGE */
+.about-page {
+    position: relative;
+    background: transparent;
+}
+
+.about-page ul {
+    color: white;
+}
+
+/* Blurred background */
+.about-page::before,
+.gallery-page::before {
+    content: "";
+    position: fixed;
+    top: -10px;
+    left: -10px;
+    width: calc(100% + 20px);
+    height: calc(100% + 20px);
+    background-image: url("images/P2.JPG");
+    background-size: cover;
+    background-position: center;
+    filter: blur(8px);
+    z-index: -1;
+}
+
+/* Sheer black content box */
+.about-page main {
+    background-color: rgba(0, 0, 0, 0.70);
+    color: white;
+    width: 75%;
+    margin: 3% auto;
+    padding: 3%;
+    box-sizing: border-box;
+}
+
+/* About page text */
+.about-page h2,
+.about-page h3,
+.about-page p,
+.about-page li {
+    color: white;
+}
+
+/* Contact form */
+.about-page label {
+    color: white;
+    margin-top: 10px;
+    margin-bottom: 5px;
+}
+
+.about-page input,
+.about-page textarea {
+    background-color: rgba(0, 0, 0, 0.45);
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.about-page label,
+.about-page input,
+.about-page textarea {
+    display: block;
+}
+
+/* GALLERY PAGE */
+.gallery-page {
+    background-color: #85898D;
+}
+.gallery-page::before {
+    background-image: url("images/P2.JPG");
+}
+body.gallery-page main {
+    display: grid;
+    grid-template-columns: 20% 1fr;
+    gap: 35px;
+    align-items: start;
+}
+
+/* Gallery introduction box */
+.gallery-intro {
+    background-color: rgba(0, 0, 0, 0.70);
+    padding: 25px;
+    width: auto;
+    height: 350px;
+    box-sizing: border-box;
+}
+body.gallery-page main h2 {
+    color: white;
+}
+body.gallery-page main p {
+    color: white;
+}
+
+/* Gallery photo arrangement */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    width: 100%;
+    margin: 0;
+}
+.gallery img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+}
+
+/* COLLECTIONS PAGE */
+.collections-page {
+    position: relative;
+    background: transparent;
+}
+
+.collections-page::before {
+    content: "";
+    position: fixed;
+    top: -10px;
+    left: -10px;
+    width: calc(100% + 20px);
+    height: calc(100% + 20px);
+    background-image: url("images/P2.JPG");
+    background-size: cover;
+    background-position: center;
+    filter: blur(8px);
+    z-index: -1;
+}
+
+.collections-page main {
+    background-color: rgba(0, 0, 0, 0.70);
+    color: white;
+    width: 75%;
+    margin: 3% auto;
+    padding: 3%;
+    box-sizing: border-box;
+}
+
+.collections-page h2,
+.collections-page h3 {
+    color: white;
+}
+
+.collections-page p,
+.collections-page li {
+    color: white;
+}
+
+.collections-page table {
+    width: 100%;
+    border-collapse: collapse;
+    color: white;
+}
+
+.collections-page th,
+.collections-page td {
+    border: 1px solid white;
+    padding: 12px;
+    text-align: left;
+}
+
+.collections-page th {
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+/* VIDEOS PAGE */
+.videos-page {
+    position: relative;
+    background: transparent;
+}
+
+.videos-page::before {
+    content: "";
+    position: fixed;
+    top: -10px;
+    left: -10px;
+    width: calc(100% + 20px);
+    height: calc(100% + 20px);
+    background-image: url("images/P2.JPG");
+    background-size: cover;
+    background-position: center;
+    filter: blur(8px);
+    z-index: -1;
+}
+
+.videos-page main {
+    background-color: rgba(0, 0, 0, 0.70);
+    color: white;
+    width: 60%;
+    margin: 3% auto;
+    padding: 4%;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.video-intro {
+    width: 35%;
+}
+.video-content {
+    width: 65%;
+}
+
+.videos-page video {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    display: block;
+    margin: 0;
+}
+.videos-page h2,
+.videos-page p {
+    color: white;
+}
+
+/* MOBILE NAVIGATION */
+@media (max-width: 700px) {
+    header {
+        flex-direction: column;
+        align-items: center;
+    }
+    header h1 {
+        text-align: center;
+    }
+    nav {
+        width: 100%;
+    }
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px 18px;
+    }
+    nav li {
+        margin-right: 0;
+    }
+    body.gallery-page main {
+    display: flex;
+    flex-direction: column;
+}
+
+.gallery-intro {
+    width: 100%;
+    height: auto;
+}
+
+.videos-page main {
+    width: 90%;
+}
+}
